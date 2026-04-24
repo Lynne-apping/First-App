@@ -1,0 +1,6 @@
+{
+  "name": "Jiula Craft Vision",
+  "description": "An AI-powered project generator and visualizer for leatherwork, jewelry, and craft enthusiasts using products from jiula.com.au.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI Project Generation", "Visual Product Matching"]
+}
